@@ -424,7 +424,7 @@ export const slides = [
   {
     image: "/projects/slab-crew.jpg",
     kicker: "Residential grey structure",
-    title: "Starting from Rs 2,950 per sq. ft.",
+    title: "From Rs\u00a02,950 per\u00a0sq.\u00a0ft.",
     text: "Foundations, reinforced concrete, and roof slabs with Grade-60 steel.",
     primary: { label: "Calculate cost", to: "/calculator" },
     secondary: { label: "Grey structure", to: "/services#grey-structure" },
